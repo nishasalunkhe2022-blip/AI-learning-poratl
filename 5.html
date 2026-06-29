@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Learning Portal - Contact & Support</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f8fc;
+    color:#333;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:36px;
+}
+
+nav{
+    background:#1565c0;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card h2{
+    color:#1565c0;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+ul{
+    margin-left:25px;
+    line-height:2;
+}
+
+form{
+    margin-top:20px;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+button{
+    background:#1565c0;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0b3c8c;
+}
+
+.info{
+    background:#e3f2fd;
+    border-left:6px solid #1565c0;
+    padding:20px;
+    border-radius:10px;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+header h1{
+    font-size:28px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>AI Learning Portal</h1>
+<p>Contact & Support</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="2.html">About AI</a>
+<a href="3.html">portal</a>
+<a href="4.html">learning</a>
+<a href="5.html">AI</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Contact Us</h2>
+<p>
+If you have questions, suggestions, or need help with AI learning, feel free to contact us.
+</p>
+</div>
+
+<div class="card">
+<h2>Contact Information</h2>
+
+<p><strong>Email:</strong> support@ailearningportal.com</p>
+<p><strong>Phone:</strong> +91 98765 43210</p>
+<p><strong>Location:</strong> Maharashtra, India</p>
+
+</div>
+
+<div class="card">
+<h2>Support Services</h2>
+
+<ul>
+<li>Course Guidance</li>
+<li>Project Assistance</li>
+<li>Technical Support</li>
+<li>Career Counseling</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h2>Send Your Feedback</h2>
+
+<form onsubmit="return submitForm()">
+
+<input type="text" id="name" placeholder="Enter Your Name" required>
+
+<input type="email" id="email" placeholder="Enter Your Email" required>
+
+<textarea id="message" placeholder="Write Your Feedback..." required></textarea>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+
+</div>
+
+<div class="card">
+<h2>Thank You</h2>
+
+<p>
+Thank you for visiting our AI Learning Portal. Keep learning, keep innovating, and build the future with AI!
+</p>
+
+</div>
+
+<div class="info">
+
+<h2>Student Information</h2>
+
+<p><strong>Name:</strong> Ms. Nisha Salunkhe</p>
+
+<p><strong>College:</strong> KBP Polytechnic, Satara</p>
+
+<p><strong>Course:</strong> AI for Software Development</p>
+
+<p><strong>Date:</strong> 29/06/2026</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 AI Learning Portal<br>
+Developed by <strong>Ms. Nisha Salunkhe</strong><br>
+KBP Polytechnic, Satara | AI for Software Development
+</p>
+
+</footer>
+
+<script>
+function submitForm(){
+
+let name=document.getElementById("name").value;
+
+alert("Thank You, " + name + "!\n\nYour feedback has been submitted successfully.");
+
+document.querySelector("form").reset();
+
+return false;
+
+}
+</script>
+
+</body>
+</html>
